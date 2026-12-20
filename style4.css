@@ -1,0 +1,56 @@
+/* 第四版：連貫首頁、單一標誌、扁平挑戰頁、個人中心 */
+.brand{letter-spacing:.06em}
+.brand .hl{display:inline-block;background:var(--red);color:#fff4e4;padding:0 6px;margin:0 3px;border-radius:3px;transform:rotate(-4deg)}
+.link{background:none;border:0;padding:0;color:var(--red-d);font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:32px}
+
+/* 首頁 */
+.home .hero{padding:48px 0 44px}
+.home .pair{display:grid;grid-template-columns:1.5fr 1fr;gap:64px;padding:48px 0;border-top:1px solid rgba(51,49,45,.25);align-items:center}
+.home .pair .cta h2{font-size:28px}
+.home .pair .cta p{color:var(--ink2);margin:4px 0 18px}
+.home .tag p{font-size:16px;margin-top:8px}
+.home .tag .src{font-size:14px;color:var(--ink2)}
+.home .tag .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.home .foot{border-top:1px solid rgba(51,49,45,.25);margin-top:0}
+@media (max-width:860px){.home .pair{grid-template-columns:1fr;gap:28px;padding:36px 0}}
+
+/* 挑戰：不做卡片，選項為編號清單 */
+.sheet{border:0;background:none;padding:6px 0 0;max-width:680px;margin:0}
+.sheet.result,.sheet.intro{padding:6px 0 0}
+.sheet.intro,.sheet.result{text-align:left}
+.intro .rules{margin:16px 0 22px;max-width:none}
+.result .stampbox{justify-items:start;min-height:140px}
+.result .acct{justify-content:flex-start!important}
+.lvline{margin-top:10px;color:var(--ink2);font-size:15px}
+.prog i{height:6px;border-radius:0;box-shadow:none;background:rgba(51,49,45,.18)}
+.opts{gap:0;margin-top:18px;border-top:1px solid rgba(51,49,45,.25)}
+.opt{background:none;box-shadow:none!important;border-radius:0;border-bottom:1px solid rgba(51,49,45,.25);padding:16px 8px;min-height:60px;transform:none!important}
+.opt:hover:not(:disabled){background:rgba(246,235,214,.6)}
+.opt b{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink);font-family:var(--serif)}
+.opt.right{background:rgba(82,118,83,.16)}.opt.right b{background:var(--green);color:#fff;box-shadow:none}
+.opt.wrong{background:rgba(232,91,69,.14)}.opt.wrong b{background:var(--red);color:#fff;box-shadow:none}
+.fb{background:none;border-left:4px solid var(--green);padding:2px 14px}
+.fb.bad{background:none;border-left-color:var(--red)}
+
+/* 個人中心 */
+.me .mehead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+.me .acctline{font-size:15px}.me .acctline small{display:block;color:var(--ink2);font-size:12px}
+.lvsec{padding:26px 0 34px;border-top:1px solid rgba(51,49,45,.25);border-bottom:1px solid rgba(51,49,45,.25);margin-bottom:34px}
+.lvtop{display:flex;align-items:center;gap:22px}
+.lvtop h3{font-size:34px}.lvtop p{color:var(--ink2)}
+.lvtop .stamp{width:96px;height:96px;font-size:26px;flex:none}
+.bar{height:10px;border-radius:0;box-shadow:none;background:rgba(51,49,45,.16);margin:22px 0 18px}
+.ladder{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.ladder li{padding:12px 12px 0 0;border-top:3px solid rgba(51,49,45,.18);display:flex;flex-direction:column;color:var(--ink2)}
+.ladder li b{font-family:var(--serif);font-size:18px}.ladder li em{font-style:normal;font-size:14px}
+.ladder li.done{border-top-color:var(--green);color:var(--ink)}
+.ladder li.now{border-top-color:var(--red);color:var(--ink)}.ladder li.now b{color:var(--red-d)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+@media (max-width:860px){.two{grid-template-columns:1fr;gap:36px}.lvtop h3{font-size:28px}.ladder li em{font-size:12px}}
+.mesub{font-size:22px;padding-bottom:8px;margin-bottom:6px;border-bottom:2px solid var(--ink)}
+.rec{grid-template-columns:auto 1fr auto;align-items:center}
+.res{font:900 15px var(--serif);color:var(--ink2);min-width:46px}.res.ok{color:var(--green-d)}
+.favitem{padding:12px 0}.favitem .ft{font-family:var(--serif);font-size:19px}
+.me .empty{border:0;background:none;text-align:left;padding:18px 0}
+.me .tabs{gap:6px}
+.opt span,.fb,.q+.tl{font-family:"Noto Sans","Charis SIL","Gentium Plus","DejaVu Sans",var(--sans)}
